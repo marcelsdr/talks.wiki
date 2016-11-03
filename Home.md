@@ -1,23 +1,23 @@
 
 Here is a summary of last night presentation. I included links to all the resources mentioned.
 
-Wireless Innovation Forum
+**Wireless Innovation Forum**
 http://www.wirelessinnovation.org/
 
-Software-defined radio
+**Software-defined radio**
 https://en.wikipedia.org/wiki/Software-defined_radio
 
-Projects 
+# Projects 
 
-ISEE-3 Reboot 
+**ISEE-3 Reboot **
 https://www.facebook.com/ISEE3Reboot/
 http://www.rtl-sdr.com/rebooting-isee-3-usrp-software-defined-radios/
 
-OpenBTS | Open Source Cellular Infrastructure
+**OpenBTS | Open Source Cellular Infrastructure**
 http://openbts.org
 http://openbts.org/hardware/
 
-SDR Platforms
+**SDR Platforms**
 
 HackRF One - an open source SDR platform
 https://greatscottgadgets.com/hackrf/
@@ -40,7 +40,7 @@ http://www.nooelec.com/store/sdr/nesdr-mini-2-plus.html
 Airspy Low Cost High Performance SDR
 http://airspy.com/
 
-Software
+**Software**
 
 GNURadio - Open-source software development toolkit that provides signal processing blocks to implement software radios.
 http://gnuradio.org/
@@ -55,13 +55,13 @@ http://gqrx.dk/
 Airspy - Software package - SDRSharp Plugins 
 http://airspy.com/download/
 
-IQ Data
+**IQ Data**
 
 http://www.ni.com/tutorial/4805/en/
 http://whiteboard.ping.se/SDR/IQ
 http://www.tek.com/blog/what%E2%80%99s-your-iq-%E2%80%93-about-quadrature-signals%E2%80%A6
 
-Modulation
+**Signal Modulation**
 
 https://en.wikipedia.org/wiki/Modulation
 
