@@ -19,25 +19,25 @@ http://openbts.org/hardware/
 
 ### SDR Platforms
 
-HackRF One - an open source SDR platform
++HackRF One - an open source SDR platform
 https://greatscottgadgets.com/hackrf/
 
-USRP B210 
++USRP B210 
 https://www.ettus.com/product/details/UB210-KIT
 
-USRP B205mini-i 
++USRP B205mini-i 
 https://www.ettus.com/product/category/USRP-Bus-Series
 
-USRP B200
++USRP B200
 https://www.ettus.com/product/details/UB200-KIT	
 
-NooElec NESDR XTR+ Tiny Extended-Range TCXO-Based SDR & DVB-T USB Stick
++NooElec NESDR XTR+ Tiny Extended-Range TCXO-Based SDR & DVB-T USB Stick
 http://www.nooelec.com/store/sdr/nesdr-xtr-plus.html
 
-NooElec NESDR Mini 2+ 0.5PPM TCXO USB RTL-SDR Receiver 
++NooElec NESDR Mini 2+ 0.5PPM TCXO USB RTL-SDR Receiver 
 http://www.nooelec.com/store/sdr/nesdr-mini-2-plus.html
 
-Airspy Low Cost High Performance SDR
++Airspy Low Cost High Performance SDR
 http://airspy.com/
 
 ### Software
